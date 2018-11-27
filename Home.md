@@ -1,6 +1,6 @@
 Welcome to the poc-tracing-zipkin wiki!
 
-Rodar Servidor Zipkin:
+#Rodar Servidor Zipkin
 
 Entrar no diretório "docker-zipkin-master" e rodar o comando docker-compose up
 
