@@ -63,3 +63,6 @@ https://medium.com/oracledevs/setup-a-distributed-tracing-infrastructure-with-zi
 https://docs.spring.io/autorepo/docs/spring-cloud-stream-binder-kafka-docs/1.1.0.BUILD-SNAPSHOT/reference/htmlsingle/
 <br>
 https://github.com/spring-cloud/spring-cloud-sleuth/issues/1001
+
+Cassandra:
+https://hub.docker.com/_/cassandra/
