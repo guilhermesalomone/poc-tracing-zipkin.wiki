@@ -15,7 +15,7 @@ Para rodar o projeto com Jaeger deve rodar os servidores:
 <li> <b> Jaeger => </b> docker run -d --name jaeger  -e COLLECTOR_ZIPKIN_HTTP_PORT=9411  -p 5775:5775/udp  -p 6831:6831/udp  -p 6832:6832/udp  -p 5778:5778  -p 16686:16686  -p 14268:14268  -p 9411:9411  jaegertracing/all-in-one:1.7 </li>
 <li> <b> Jaeger com Cassandra => </b> docker run -d --name jaeger -e SPAN_STORAGE_TYPE=cassandra -e COLLECTOR_ZIPKIN_HTTP_PORT=9411  -p 5775:5775/udp  -p 6831:6831/udp  -p 6832:6832/udp  -p 5778:5778  -p 16686:16686  -p 14268:14268  -p 9411:9411  jaegertracing/all-in-one:1.7 </li>
 <li> <b> Elasticsearch => </b> docker run -p 9200:9200 -p 9300:9300 -e discovery.type=single-node -e http.host=0.0.0.0 -e transport.host=0.0.0.0 -e xpack.security.enabled=false -e node.ingest=true -e network.host=0.0.0.0 -e http.publish_host=172.29.147.119 docker.elastic.co/elasticsearch/elasticsearch:5.6.8 </li>
-<li><b>Apache Cassandra => </b> docker run --name some-cassandra -d cassandra </li>
+<li><b>Apache Cassandra => </b> docker run -p 9042:9042 --name some-cassandra -d cassandra </li>
 </la>
 <br>
 
