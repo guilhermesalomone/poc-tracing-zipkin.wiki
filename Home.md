@@ -13,6 +13,8 @@ Para rodar o projeto com Jaeger deve rodar os servidores:
 <li> <b> Kafka => </b> docker run -p 2181:2181 -p 9092:9092 -e SERVICE_9092_NAME=kafka-transacional -e ZOOKEEPER_ADDRESS=localhost:2181 -e SERVICE_2181_NAME=kafka-transacional-zookeeper  -e ADVERTISED_HOST=localhost -e KAFKA_ADVERTISED_HOST_NAME=localhost -e ADVERTISED_PORT=9092 -e KAFKA_ZOOKEEPER_CONNECT=localhost:2181  docker-registry.saqueepague.local:5000/tools/kafka/messageria:1.0.1 </li>
 
 <li> <b> Jaeger => </b> docker run -d --name jaeger  -e COLLECTOR_ZIPKIN_HTTP_PORT=9411  -p 5775:5775/udp  -p 6831:6831/udp  -p 6832:6832/udp  -p 5778:5778  -p 16686:16686  -p 14268:14268  -p 9411:9411  jaegertracing/all-in-one:1.7 </li>
+<li> <b> Elasticsearch => </b> docker run -p 9200:9200 -p 9300:9300 -e discovery.type=single-node -e http.host=0.0.0.0 -e transport.host=0.0.0.0 -e xpack.security.enabled=false -e node.ingest=true -e network.host=0.0.0.0 -e http.publish_host=172.29.147.119 docker.elastic.co/elasticsearch/elasticsearch:5.6.8 </li>
+
 </la>
 <br>
 
